@@ -1,0 +1,766 @@
+{
+ "palette": [
+  [
+   7,
+   7,
+   7
+  ],
+  [
+   7,
+   5,
+   0
+  ],
+  [
+   1,
+   0,
+   0
+  ],
+  [
+   7,
+   2,
+   0
+  ],
+  [
+   5,
+   3,
+   0
+  ],
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   7,
+   7,
+   7
+  ],
+  [
+   3,
+   2,
+   0
+  ]
+ ],
+ "screen": [
+  640,
+  480
+ ],
+ "poses": {
+  "a": [
+   {
+    "kind": "rect",
+    "colour": 0,
+    "cx": 320,
+    "cy": 240,
+    "rx": 320,
+    "ry": 240,
+    "rsum": 0,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 438,
+    "cy": 356,
+    "rx": 62,
+    "ry": 46,
+    "rsum": 74,
+    "clip": null,
+    "slope": [
+     1,
+     2
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 470,
+    "cy": 300,
+    "rx": 56,
+    "ry": 44,
+    "rsum": 68,
+    "clip": null,
+    "slope": [
+     1,
+     2
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 500,
+    "cy": 240,
+    "rx": 48,
+    "ry": 42,
+    "rsum": 60,
+    "clip": null,
+    "slope": [
+     1,
+     2
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 516,
+    "cy": 186,
+    "rx": 40,
+    "ry": 36,
+    "rsum": 50,
+    "clip": null,
+    "slope": [
+     1,
+     2
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 248,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     214,
+     20,
+     282,
+     130
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 248,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     214,
+     18,
+     282,
+     62
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "rect",
+    "colour": 4,
+    "cx": 248,
+    "cy": 84,
+    "rx": 20,
+    "ry": 10,
+    "rsum": 0,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 322,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     288,
+     20,
+     356,
+     130
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 322,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     288,
+     18,
+     356,
+     62
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "rect",
+    "colour": 4,
+    "cx": 322,
+    "cy": 84,
+    "rx": 20,
+    "ry": 10,
+    "rsum": 0,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 285,
+    "cy": 340,
+    "rx": 112,
+    "ry": 118,
+    "rsum": 150,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 196,
+    "cy": 336,
+    "rx": 30,
+    "ry": 46,
+    "rsum": 48,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 374,
+    "cy": 336,
+    "rx": 30,
+    "ry": 46,
+    "rsum": 48,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 230,
+    "cy": 448,
+    "rx": 40,
+    "ry": 22,
+    "rsum": 44,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 340,
+    "cy": 448,
+    "rx": 40,
+    "ry": 22,
+    "rsum": 44,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 285,
+    "cy": 190,
+    "rx": 102,
+    "ry": 90,
+    "rsum": 132,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 250,
+    "cy": 172,
+    "rx": 16,
+    "ry": 20,
+    "rsum": 26,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 320,
+    "cy": 172,
+    "rx": 16,
+    "ry": 20,
+    "rsum": 26,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 6,
+    "cx": 245,
+    "cy": 166,
+    "rx": 7,
+    "ry": 7,
+    "rsum": 10,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 6,
+    "cx": 315,
+    "cy": 166,
+    "rx": 7,
+    "ry": 7,
+    "rsum": 10,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 3,
+    "cx": 216,
+    "cy": 208,
+    "rx": 22,
+    "ry": 17,
+    "rsum": 28,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 3,
+    "cx": 354,
+    "cy": 208,
+    "rx": 22,
+    "ry": 17,
+    "rsum": 28,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 2,
+    "cx": 285,
+    "cy": 220,
+    "rx": 22,
+    "ry": 14,
+    "rsum": 26,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   }
+  ],
+  "b": [
+   {
+    "kind": "rect",
+    "colour": 0,
+    "cx": 320,
+    "cy": 240,
+    "rx": 320,
+    "ry": 240,
+    "rsum": 0,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 440,
+    "cy": 382,
+    "rx": 62,
+    "ry": 42,
+    "rsum": 72,
+    "clip": null,
+    "slope": [
+     2,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 478,
+    "cy": 330,
+    "rx": 56,
+    "ry": 40,
+    "rsum": 66,
+    "clip": null,
+    "slope": [
+     2,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 508,
+    "cy": 276,
+    "rx": 48,
+    "ry": 36,
+    "rsum": 58,
+    "clip": null,
+    "slope": [
+     2,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 522,
+    "cy": 224,
+    "rx": 40,
+    "ry": 32,
+    "rsum": 48,
+    "clip": null,
+    "slope": [
+     2,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 248,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     214,
+     20,
+     282,
+     130
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 248,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     214,
+     18,
+     282,
+     62
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "rect",
+    "colour": 4,
+    "cx": 248,
+    "cy": 84,
+    "rx": 20,
+    "ry": 10,
+    "rsum": 0,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 322,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     288,
+     20,
+     356,
+     130
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 322,
+    "cy": 96,
+    "rx": 34,
+    "ry": 78,
+    "rsum": 78,
+    "clip": [
+     288,
+     18,
+     356,
+     62
+    ],
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "rect",
+    "colour": 4,
+    "cx": 322,
+    "cy": 84,
+    "rx": 20,
+    "ry": 10,
+    "rsum": 0,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 285,
+    "cy": 340,
+    "rx": 112,
+    "ry": 118,
+    "rsum": 150,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 190,
+    "cy": 306,
+    "rx": 28,
+    "ry": 52,
+    "rsum": 50,
+    "clip": null,
+    "slope": [
+     2,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 380,
+    "cy": 342,
+    "rx": 30,
+    "ry": 44,
+    "rsum": 48,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 230,
+    "cy": 448,
+    "rx": 40,
+    "ry": 22,
+    "rsum": 44,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 340,
+    "cy": 448,
+    "rx": 40,
+    "ry": 22,
+    "rsum": 44,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 1,
+    "cx": 285,
+    "cy": 190,
+    "rx": 102,
+    "ry": 90,
+    "rsum": 132,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 250,
+    "cy": 172,
+    "rx": 16,
+    "ry": 20,
+    "rsum": 26,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 5,
+    "cx": 320,
+    "cy": 172,
+    "rx": 16,
+    "ry": 20,
+    "rsum": 26,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 6,
+    "cx": 245,
+    "cy": 166,
+    "rx": 7,
+    "ry": 7,
+    "rsum": 10,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 6,
+    "cx": 315,
+    "cy": 166,
+    "rx": 7,
+    "ry": 7,
+    "rsum": 10,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 3,
+    "cx": 216,
+    "cy": 208,
+    "rx": 22,
+    "ry": 17,
+    "rsum": 28,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "diamond",
+    "colour": 3,
+    "cx": 354,
+    "cy": 208,
+    "rx": 22,
+    "ry": 17,
+    "rsum": 28,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   },
+   {
+    "kind": "rect",
+    "colour": 2,
+    "cx": 285,
+    "cy": 216,
+    "rx": 20,
+    "ry": 4,
+    "rsum": 0,
+    "clip": null,
+    "slope": [
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

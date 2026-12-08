@@ -1,0 +1,20 @@
+# Build outputs and generated data.
+#
+# Everything here is reproduced by the scripts in the README, so none of
+# it needs to be in the repository.
+
+# The shuttle precheck's staging area: the built GDS and LEF.
+tt_submission/
+
+# The Python model's frames and the expected-frame dump.
+sim/*.ppm
+sim/*.bin
+shots/expected-frames.json
+
+# The flow's own run tree.
+pdk/runs/
+runs/
+
+# Editor and OS noise.
+*.swp
+.DS_Store
